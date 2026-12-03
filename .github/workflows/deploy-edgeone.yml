@@ -27,6 +27,7 @@ jobs:
         run: |
           pnpm build
           cp dist/index.html dist/404.html
+          find dist -type f -size +24M -print -delete
 
       - name: Deploy to EdgeOne Makers
         env:
